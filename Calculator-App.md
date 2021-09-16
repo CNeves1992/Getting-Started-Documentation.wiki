@@ -1,7 +1,7 @@
 # Calculate the price of lunch
 
 ### Calculator App
-The calculator app is used to calculate various math equations.
+The calculator app is used to add, subtract, divide, and multiply numbers.
 
 ### How to add items together
 1. Open the calculator app
